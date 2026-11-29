@@ -1,0 +1,10 @@
+{
+  "appId": "com.reminders.pro",
+  "appName": "Reminders Pro",
+  "webDir": "www",
+  "plugins": {
+    "LocalNotifications": {
+      "iconColor": "#000000"
+    }
+  }
+}
